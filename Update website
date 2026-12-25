@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090812">
+<meta name="description" content="AURAVIA — create beautiful digital greeting cards, invitations and secret messages for life's special moments.">
+<meta property="og:title" content="AURAVIA — Create. Celebrate. Connect.">
+<meta property="og:description" content="Make a beautiful greeting card or secret message and share it with someone special.">
+<title>AURAVIA — Create. Celebrate. Connect.</title>
+<style>
+:root{--bg:#090812;--panel:#141222;--panel2:#1c1830;--gold:#e9c77a;--gold2:#fff0bd;--purple:#a78bfa;--muted:#aaa5bd;--text:#f8f5ff;--line:rgba(255,255,255,.12);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 5%,rgba(113,74,176,.22),transparent 35%),radial-gradient(ellipse at 88% 24%,rgba(181,132,65,.12),transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}button,input,textarea,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(9,8,18,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.2em;font-size:19px}.brandmark{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;color:#191224;background:linear-gradient(135deg,var(--gold2),var(--gold),#a78bfa);box-shadow:0 0 28px #caa75a33;font-size:19px}.navlinks{display:flex;gap:25px;color:#d1cddd;font-size:13px}.navlinks a:hover{color:var(--gold2)}.navcta,.btn{border:0;cursor:pointer;border-radius:999px;padding:12px 19px;font-weight:750;transition:.2s}.navcta,.btn.primary{color:#21182a;background:linear-gradient(110deg,var(--gold2),var(--gold));box-shadow:0 8px 30px #d5ad5930}.btn:hover,.navcta:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:#ffffff0b;color:var(--text);border:1px solid var(--line)}.menu{display:none;background:none;color:white;border:1px solid var(--line);border-radius:12px;padding:8px 12px}.hero{padding:88px 0 74px;position:relative;overflow:hidden}.hero:before,.hero:after{content:"";position:absolute;border:1px solid #e9c77a22;border-radius:50%;width:390px;height:390px;right:-140px;top:25px;pointer-events:none}.hero:after{width:270px;height:270px;right:-80px;top:85px;border-color:#a78bfa30}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}.eyebrow:before{content:"";width:25px;height:1px;background:var(--gold)}h1{font-size:clamp(44px,7vw,82px);line-height:1.02;letter-spacing:-.055em;margin:22px 0 20px;max-width:760px}.gradient{background:linear-gradient(100deg,#fff2c9 5%,#e7c16e 42%,#c6a4ff 92%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:610px;color:#c1bbd0;font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-note{display:flex;gap:18px;flex-wrap:wrap;margin-top:34px;color:#aaa4b9;font-size:12px}.hero-note span:before{content:"✦";color:var(--gold);margin-right:7px}.hero-art{position:absolute;right:7%;top:125px;width:280px;height:310px;display:grid;place-items:center;pointer-events:none}.orb{width:215px;height:215px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff0c8,#c99b4c 16%,#6b4c8e 47%,#171226 70%);box-shadow:0 0 70px #a78bfa33,0 0 110px #d5ad5922;position:relative}.orb:before,.orb:after{content:"✦";position:absolute;color:var(--gold2);font-size:28px}.orb:before{top:5px;left:12px}.orb:after{right:-25px;bottom:18px;font-size:17px}.orbcore{position:absolute;inset:36px;border:1px solid #fff7d566;border-radius:50%;display:grid;place-items:center;color:#fff0c7;font-size:62px;text-shadow:0 0 24px #ffe3a0}.section{padding:72px 0}.section-head{max-width:700px;margin-bottom:30px}.section-head h2{font-size:clamp(30px,4vw,45px);line-height:1.1;letter-spacing:-.035em;margin:12px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.template,.panel,.info-card{background:linear-gradient(145deg,#1a1728ed,#100e1b);border:1px solid var(--line);border-radius:var(--radius);padding:23px;box-shadow:0 18px 55px #0002}.feature-icon{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,#e9c77a24,#a78bfa25);border:1px solid #e9c77a30;font-size:22px}.feature h3,.template h3{margin:16px 0 6px;font-size:18px}.feature p,.template p{color:var(--muted);font-size:13px;margin:0}.template{padding:0;overflow:hidden}.template-art{height:150px;display:grid;place-items:center;text-align:center;padding:18px;background:radial-gradient(circle at 50% 20%,#c79d562a,transparent 55%),linear-gradient(135deg,#21182e,#11101c);position:relative}.template-art:before{content:"";position:absolute;inset:12px;border:1px solid #e9c77a55;border-radius:13px}.template-art strong{font-family:Georgia,serif;font-size:25px;color:#f5dfac;position:relative}.template-body{padding:19px}.template-body button{margin-top:15px}.maker-layout{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}.panel h3{margin:0 0 18px;font-size:19px}.field{display:block;margin-bottom:14px}.field span{display:block;font-size:12px;color:#c9c3d6;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:1px solid #ffffff1c;background:#0c0a15;color:white;border-radius:12px;padding:12px 13px;outline:none}.field textarea{min-height:105px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{border-color:#d6b56d;box-shadow:0 0 0 3px #d6b56d18}.preview-wrap{background:radial-gradient(circle at 50% 15%,#a78bfa22,transparent 55%),#0d0b17;border:1px solid var(--line);border-radius:18px;padding:17px;min-height:360px;display:grid;place-items:center}.greeting-card{width:min(100%,370px);min-height:300px;border-radius:17px;padding:27px 23px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(145deg,#261c38,#12101e);border:1px solid #e9c77a88;box-shadow:0 20px 50px #0006;position:relative;overflow:hidden}.greeting-card:before{content:"";position:absolute;inset:9px;border:1px solid #e9c77a55;border-radius:11px}.greeting-card .tiny{font-size:10px;letter-spacing:.22em;color:var(--gold);position:relative}.greeting-card h3{font:clamp(28px,4vw,39px)/1.12 Georgia,serif;color:#ffedc1;margin:17px 0 10px;position:relative}.greeting-card p{font-size:14px;color:#e3d9ed;white-space:pre-wrap;overflow-wrap:anywhere;position:relative}.greeting-card .to{font-size:12px;color:#c7b5e9;position:relative}.greeting-card .from{margin-top:20px;color:var(--gold);font-size:12px;position:relative}.preview-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}.preview-actions .btn{flex:1;min-width:130px}.hint{color:#9d97ad;font-size:11px;margin:12px 0 0}.secret-layout{display:grid;grid-template-columns:1fr 1fr;gap:18px}.secret-box{background:linear-gradient(145deg,#20172e,#100e1b);border:1px solid #a78bfa44;border-radius:var(--radius);padding:25px}.seal{width:100px;height:100px;border-radius:50%;margin:20px auto;background:radial-gradient(circle at 35% 30%,#f6dfa5,#b17d39 55%,#57335f);border:5px double #f9e8b4;display:grid;place-items:center;color:#28192b;font:30px Georgia;box-shadow:0 0 35px #c9a05a33;cursor:pointer}.secret-reveal{display:none;text-align:center;padding:15px;border:1px dashed #d6b56d66;border-radius:14px;color:#f5e7c7;white-space:pre-wrap;overflow-wrap:anywhere}.secret-reveal.show{display:block}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{padding:20px;border:1px solid var(--line);border-radius:17px;background:#ffffff06}.step b{color:var(--gold);font-size:12px;letter-spacing:.12em}.step h3{font-size:16px;margin:8px 0}.step p{font-size:13px;color:var(--muted);margin:0}.faq{display:grid;gap:10px}.faq details{border:1px solid var(--line);border-radius:14px;background:#ffffff06;padding:15px 17px}.faq summary{cursor:pointer;font-weight:700}.faq details p{color:var(--muted);font-size:13px;margin-bottom:0}.footer{border-top:1px solid var(--line);padding:35px 0 28px;color:#aaa4b9}.footer-top{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-links{display:flex;gap:17px;flex-wrap:wrap;font-size:12px}.footer small{display:block;margin-top:23px;font-size:11px}.legal{color:#aaa4b9;font-size:14px;max-width:820px}.legal h3{color:#f5e9c9;margin-top:24px}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#f0d99e;color:#21182a;padding:11px 17px;border-radius:999px;font-size:13px;font-weight:800;z-index:50;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}.hidden{display:none!important}.mobile-links{display:none}
+@media(max-width:800px){.navlinks{display:none}.menu{display:block}.mobile-links.open{display:flex;flex-direction:column;padding:0 0 16px;gap:13px;color:#d1cddd}.hero{padding:64px 0 55px}.hero-art{opacity:.22;right:-60px;top:100px;transform:scale(.8)}.hero-content{position:relative;z-index:1}.grid{grid-template-columns:repeat(2,1fr)}.maker-layout,.secret-layout{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.section{padding:55px 0}}
+@media(max-width:520px){.wrap{width:min(100% - 26px,1120px)}.nav{height:66px}.brand{font-size:16px}.navcta{padding:10px 13px;font-size:12px}.hero p{font-size:15px}.grid{grid-template-columns:1fr}.feature{padding:19px}.hero-art{right:-115px;top:120px}.section-head{margin-bottom:22px}.panel,.secret-box{padding:18px}.preview-wrap{padding:10px;min-height:330px}.footer-top{display:block}.footer-links{margin-top:15px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brandmark">✦</span><span>AURAVIA</span></a>
+      <div class="navlinks"><a href="#explore">Explore</a><a href="#maker">Card Maker</a><a href="#secret">Secret Message</a><a href="#about">About</a></div>
+      <a class="navcta" href="#maker">Create a card ↗</a>
+      <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </nav>
+    <div class="mobile-links" id="mobileLinks"><a href="#explore">Explore</a><a href="#maker">Card Maker</a><a href="#secret">Secret Message</a><a href="#about">About</a></div>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="wrap hero-content">
+    <div class="eyebrow">A little magic for every moment</div>
+    <h1>Make every moment<br><span class="gradient">feel unforgettable.</span></h1>
+    <p>Create beautiful digital greetings, thoughtful invitations and secret messages — then share your moments with the people who matter.</p>
+    <div class="hero-actions"><a class="btn primary" href="#maker">Create your greeting ✦</a><a class="btn secondary" href="#explore">Explore experiences</a></div>
+    <div class="hero-note"><span>Free to create</span><span>Made for sharing</span><span>Mobile friendly</span></div>
+  </div>
+  <div class="hero-art" aria-hidden="true"><div class="orb"><div class="orbcore">✧</div></div></div>
+</section>
+
+<section class="section" id="explore">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Explore AURAVIA</div><h2>One place. <span class="gradient">A thousand ways</span> to celebrate.</h2><p>Choose a moment and make something personal in just a few steps.</p></div>
+  <div class="grid">
+   <article class="feature"><div class="feature-icon">🎂</div><h3>Birthday Greetings</h3><p>Send a warm, personal birthday wish with a card made by you.</p></article>
+   <article class="feature"><div class="feature-icon">💌</div><h3>Thank You Notes</h3><p>Turn a simple thank-you into a message worth keeping.</p></article>
+   <article class="feature"><div class="feature-icon">🎉</div><h3>Celebration Cards</h3><p>Celebrate achievements, festivals and new beginnings.</p></article>
+   <article class="feature"><div class="feature-icon">💍</div><h3>Anniversary Wishes</h3><p>Mark meaningful milestones with thoughtful words.</p></article>
+   <article class="feature"><div class="feature-icon">✉️</div><h3>Digital Invitations</h3><p>Prepare a shareable invitation for your next gathering.</p></article>
+   <article class="feature"><div class="feature-icon">🔐</div><h3>Secret Messages</h3><p>Create a private-feeling reveal link for a fun surprise. Anyone with the link can read it.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="templates">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Ready-made inspiration</div><h2>Start with a <span class="gradient">little inspiration.</span></h2><p>Choose a starting point. You can edit every word in the card maker.</p></div>
+  <div class="grid">
+   <article class="template"><div class="template-art"><strong>Happy Birthday</strong></div><div class="template-body"><h3>Birthday sparkle</h3><p>A bright note for someone's special day.</p><button class="btn secondary use-template" data-template="birthday">Use this style</button></div></article>
+   <article class="template"><div class="template-art" style="background:radial-gradient(circle at 50% 20%,#b8a1ff30,transparent 55%),linear-gradient(135deg,#19172e,#11101c)"><strong>Thank You</strong></div><div class="template-body"><h3>Golden gratitude</h3><p>A simple, elegant way to say thanks.</p><button class="btn secondary use-template" data-template="thanks">Use this style</button></div></article>
+   <article class="template"><div class="template-art" style="background:radial-gradient(circle at 50% 20%,#e89eac2b,transparent 55%),linear-gradient(135deg,#29182d,#11101c)"><strong>Let's Celebrate</strong></div><div class="template-body"><h3>Special occasion</h3><p>Invite someone to share a happy moment.</p><button class="btn secondary use-template" data-template="celebrate">Use this style</button></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="maker">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Your creative studio</div><h2>Create a card that feels <span class="gradient">like yours.</span></h2><p>Add a name and message. Your preview updates as you type.</p></div>
+  <div class="maker-layout">
+   <div class="panel">
+    <h3>✦ Design your greeting</h3>
+    <label class="field"><span>Occasion</span><select id="occasion"><option value="A little celebration">A little celebration</option><option value="Happy Birthday">Happy Birthday</option><option value="Thank You">Thank You</option><option value="Congratulations">Congratulations</option><option value="Happy Anniversary">Happy Anniversary</option><option value="Best Wishes">Best Wishes</option><option value="You're Invited">You're Invited</option></select></label>
+    <label class="field"><span>To (name)</span><input id="toName" maxlength="45" placeholder="Someone special"></label>
+    <label class="field"><span>Your message</span><textarea id="cardMessage" maxlength="360" placeholder="Write something kind and meaningful...">Wishing you joy, bright moments and beautiful memories.</textarea></label>
+    <label class="field"><span>From</span><input id="fromName" maxlength="45" placeholder="Your name"></label>
+    <label class="field"><span>Card style</span><select id="cardStyle"><option value="gold">Midnight Gold</option><option value="violet">Royal Violet</option><option value="rose">Rose Glow</option></select></label>
+    <button class="btn primary" id="resetCard" type="button">Reset card</button>
+   </div>
+   <div class="panel">
+    <h3>Live preview</h3>
+    <div class="preview-wrap"><div class="greeting-card" id="greetingCard"><div class="tiny">AURAVIA · MADE WITH CARE</div><h3 id="previewTitle">A little celebration</h3><div class="to" id="previewTo">For someone special</div><p id="previewMessage">Wishing you joy, bright moments and beautiful memories.</p><div class="from" id="previewFrom">WITH WARM WISHES</div></div></div>
+    <div class="preview-actions"><button class="btn primary" id="downloadCard" type="button">Save card image</button><button class="btn secondary" id="shareCard" type="button">Share card</button></div>
+    <p class="hint">Save creates a shareable SVG image. Some phones may ask which app should open it.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="secret">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">A surprise in a link</div><h2>Send a <span class="gradient">secret message.</span></h2><p>Write a message and create a link that reveals it when opened. Keep private or sensitive information out of the message.</p></div>
+  <div class="secret-layout">
+   <div class="secret-box">
+    <h3>🔐 Create a reveal link</h3>
+    <label class="field"><span>Your name (optional)</span><input id="secretFrom" maxlength="45" placeholder="From"></label>
+    <label class="field"><span>Message</span><textarea id="secretText" maxlength="500" placeholder="Write your surprise message..."></textarea></label>
+    <button class="btn primary" id="makeSecret" type="button">Create secret link ↗</button>
+    <div id="secretResult" class="hidden" style="margin-top:18px"><label class="field"><span>Your share link</span><input id="secretUrl" readonly></label><div class="preview-actions"><button class="btn secondary" id="copySecret" type="button">Copy link</button><button class="btn secondary" id="whatsappSecret" type="button">WhatsApp</button></div></div>
+   </div>
+   <div class="secret-box" id="incomingSecret">
+    <h3>💌 Open a message</h3>
+    <p style="color:var(--muted);font-size:13px">If someone sent you an AURAVIA secret link, the message will appear here.</p>
+    <button class="seal" id="openSeal" type="button" aria-label="Reveal secret message">✦</button>
+    <div class="secret-reveal" id="secretReveal">Your message will appear here.</div>
+    <p class="hint" id="sealHint" style="text-align:center">Tap the seal to reveal the message.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">How it works</div><h2>Thoughtful moments, <span class="gradient">made simple.</span></h2></div>
+  <div class="steps"><div class="step"><b>01 / CHOOSE</b><h3>Pick your occasion</h3><p>Start with a greeting, invitation or secret message.</p></div><div class="step"><b>02 / PERSONALIZE</b><h3>Make it yours</h3><p>Add names and your own words to make it personal.</p></div><div class="step"><b>03 / SHARE</b><h3>Send a little joy</h3><p>Save your card or share it with friends and family.</p></div></div>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">A note about us</div><h2>Welcome to <span class="gradient">AURAVIA.</span></h2><p>AURAVIA is a creative space for digital greetings and small moments of connection. Our goal is to make it easy to create thoughtful cards and share kind words.</p></div>
+  <div class="grid">
+   <div class="info-card"><h3>Our purpose</h3><p style="color:var(--muted);font-size:13px">Make everyday celebrations feel a little more personal with simple creative tools.</p></div>
+   <div class="info-card"><h3>Privacy</h3><p style="color:var(--muted);font-size:13px">Card details are processed in your browser. Secret message text is placed inside the share URL, not stored on an AURAVIA server.</p></div>
+   <div class="info-card"><h3>Contact</h3><p style="color:var(--muted);font-size:13px">For questions or feedback, add your real contact email here before p
