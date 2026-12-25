@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100923">
+<meta name="description" content="A magical New Year 2027 secret lantern experience. Create a personal boarding pass and share a secret with friends.">
+<title>2027 SECRET LANTERN — Ultimate Edition</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Noto+Serif+Bengali:wght@400;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root{--bg:#090615;--panel:#17102b;--panel2:#21153a;--gold:#f6d58a;--gold2:#c99b48;--muted:#b9adc9;--white:#fff8eb;--line:rgba(246,213,138,.22);--shadow:0 24px 80px rgba(0,0,0,.45)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--white);font-family:"DM Sans","Noto Serif Bengali",sans-serif;background:radial-gradient(ellipse at 15% 10%,#35205c 0,transparent 35%),radial-gradient(ellipse at 85% 25%,#25133f 0,transparent 34%),linear-gradient(145deg,#090615,#100923 55%,#080511);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.23;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#f6d58a 1px,transparent 1px);background-size:83px 83px,137px 137px;background-position:0 0,40px 60px;z-index:-1}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+a{color:inherit}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+.wrap{width:min(1080px,92%);margin:auto}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:12px}
+.brand{font:700 13px Cinzel,serif;letter-spacing:.18em;color:var(--gold)}
+.pill{border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:var(--muted);font-size:11px;letter-spacing:.12em}
+.hero{text-align:center;padding:46px 0 34px;position:relative}
+.eyebrow{color:var(--gold);font:600 11px Cinzel,serif;letter-spacing:.35em}
+h1{font:800 clamp(42px,9vw,90px)/.98 Cinzel,serif;margin:18px 0 14px;letter-spacing:.015em;background:linear-gradient(110deg,#fff5d7,#e8bd67 45%,#fff0c4 70%,#b77c30);background-clip:text;-webkit-background-clip:text;color:transparent;text-shadow:0 12px 45px #d89b4930}
+.subtitle{font-family:"Noto Serif Bengali",serif;color:#d7cce5;max-width:620px;margin:0 auto;line-height:1.9;font-size:15px}
+.lantern{width:100px;height:130px;margin:26px auto 0;position:relative;filter:drop-shadow(0 0 24px #f5c76c99);animation:float 4s ease-in-out infinite}
+.lantern:before{content:"";position:absolute;left:30px;top:16px;width:40px;height:80px;border:2px solid var(--gold);border-radius:48% 48% 38% 38%;background:linear-gradient(90deg,#e7ad4b22,#ffe5a866,#a66c2622);box-shadow:inset 0 0 20px #ffdf8a88,0 0 28px #eab85c77}
+.lantern:after{content:"";position:absolute;left:47px;top:35px;width:7px;height:48px;border-radius:50%;background:#fff4be;box-shadow:0 0 18px 8px #f6d58a99}
+.lantern .cap{position:absolute;left:39px;top:7px;width:22px;height:10px;border:2px solid var(--gold);border-radius:8px}
+.lantern .tail{position:absolute;left:48px;top:98px;height:22px;border-left:2px solid var(--gold)}
+@keyframes float{50%{transform:translateY(-9px)}}
+.countdown{display:flex;justify-content:center;gap:10px;margin:26px auto 0}
+.timebox{min-width:66px;padding:12px 10px;border:1px solid var(--line);background:#ffffff08;border-radius:14px;backdrop-filter:blur(10px)}
+.timebox strong{display:block;color:var(--gold);font:700 24px Cinzel,serif}
+.timebox span{font-size:9px;color:var(--muted);letter-spacing:.15em}
+.panel{background:linear-gradient(145deg,#211637eF,#110c20f2);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:clamp(20px,4vw,34px);margin:26px auto;position:relative;overflow:hidden}
+.panel:before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,#f6d58a99,transparent)}
+.section-kicker{font:600 10px Cinzel,serif;color:var(--gold);letter-spacing:.25em}
+h2{font:700 clamp(22px,4vw,31px) Cinzel,serif;margin:9px 0 8px}
+.lead{color:var(--muted);font-family:"Noto Serif Bengali",serif;font-size:13px;line-height:1.8;margin:0 0 22px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+label{font-size:11px;color:#e7d8bb;letter-spacing:.04em}
+input,textarea{width:100%;border:1px solid #ffffff20;background:#090615a8;color:var(--white);border-radius:12px;padding:14px 15px;outline:none;transition:.2s}
+input:focus,textarea:focus{border-color:var(--gold2);box-shadow:0 0 0 3px #d7a74b1c}
+textarea{resize:vertical;min-height:90px}
+.btn{border:0;border-radius:999px;padding:14px 21px;background:linear-gradient(110deg,#f7dda0,#c99742);color:#24162b;font-weight:800;box-shadow:0 9px 28px #d7a34a2d;transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn.secondary{background:#ffffff0b;border:1px solid var(--line);color:var(--gold);box-shadow:none}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.ticket{max-width:700px;margin:25px auto 8px;border:1px solid #e7c47c88;border-radius:18px;overflow:hidden;background:linear-gradient(115deg,#281b42,#110b20);display:grid;grid-template-columns:1fr 150px;box-shadow:0 18px 55px #0007}
+.ticket-main{padding:25px}
+.ticket-side{border-left:1px dashed #f6d58a77;padding:20px 14px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:#f6d58a0a}
+.ticket-label{font:600 9px Cinzel,serif;letter-spacing:.22em;color:var(--gold)}
+.ticket-name{font:700 clamp(24px,5vw,36px) "Noto Serif Bengali",serif;margin:12px 0;color:#fff1cc;overflow-wrap:anywhere}
+.ticket-route{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:15px;margin-top:18px;color:var(--muted);font-size:11px}
+.ticket-code{font:700 20px Cinzel,serif;color:var(--gold);letter-spacing:.15em}
+.ticket-year{font:700 25px Cinzel,serif;color:var(--gold)}
+.hidden{display:none!important}
+.secret-envelope{max-width:560px;margin:20px auto;text-align:center;padding:26px;border:1px solid var(--line);border-radius:20px;background:#0b0717}
+.seal{width:92px;height:92px;border-radius:50%;margin:20px auto;background:radial-gradient(circle at 35% 28%,#ffe8a9,#bd8738 58%,#70441e);border:4px double #f8df9e;box-shadow:0 0 30px #e7b85c55;display:grid;place-items:center;color:#4a2b18;font:700 24px Cinzel;user-select:none;touch-action:manipulation}
+.seal:active{transform:scale(.96)}
+.scratchbox{max-width:520px;height:190px;margin:18px auto;position:relative;border-radius:15px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(135deg,#25183d,#0c0819);display:grid;place-items:center}
+.secret-under{padding:20px;text-align:center;font:700 19px "Noto Serif Bengali",serif;line-height:1.8;color:#ffe8b0}
+#scratchCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.note{font-size:11px;color:var(--muted);line-height:1.8;text-align:center}
+.footer{text-align:center;padding:34px 0 45px;color:#8f829f;font-size:10px;letter-spacing:.08em}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#f5d58c;color:#24162b;padding:11px 17px;border-radius:999px;font-weight:700;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:5}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:600px){.hero{padding-top:30px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.ticket{grid-template-columns:1fr 105px}.ticket-main{padding:18px}.ticket-side{padding:12px 7px}.ticket-route{font-size:9px}.topbar{padding:16px 0}.pill{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="wrap">
+<header class="topbar">
+  <div class="brand">✦ SECRET LANTERN ✦</div>
+  <div class="pill">ULTIMATE EDITION · 2027</div>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">A NEW YEAR · A NEW STORY</div>
+  <h1>2027</h1>
+  <p class="subtitle">নতুন বছরের আলোয় তৈরি হোক তোমার নিজের গল্প।<br>একটি বোর্ডিং পাস বানাও, গোপন বার্তা পাঠাও, আর আনন্দ ছড়িয়ে দাও।</p>
+  <div class="lantern" aria-label="Glowing lantern"><i class="cap"></i><i class="tail"></i></div>
+  <div class="countdown" aria-label="Countdown to 2027">
+    <div class="timebox"><strong id="days">000</strong><span>DAYS</span></div>
+    <div class="timebox"><strong id="hours">00</strong><span>HOURS</span></div>
+    <div class="timebox"><strong id="minutes">00</strong><span>MINUTES</span></div>
+    <div class="timebox"><strong id="seconds">00</strong><span>SECONDS</span></div>
+  </div>
+</section>
+
+<section class="panel" id="createPanel">
+  <div class="section-kicker">01 / YOUR PERSONAL PASS</div>
+  <h2>তোমার ২০২৭-এর যাত্রা শুরু হোক</h2>
+  <p class="lead">নিজের নাম ও একটি ছোট্ট ইচ্ছা লেখো। তোমার জন্য তৈরি হবে একটি ইউনিক ডিজিটাল বোর্ডিং পাস।</p>
+  <form id="passForm">
+    <div class="formgrid">
+      <div class="field"><label for="visitorName">তোমার নাম</label><input id="visitorName" maxlength="32" required placeholder="যেমন: Dipta"></div>
+      <div class="field"><label for="wish">২০২৭-এর জন্য তোমার ইচ্ছা</label><input id="wish" maxlength="70" placeholder="নতুন বছরে নতুন স্বপ্ন..."></div>
+      <div class="field full"><label for="secretMessage">বন্ধুর জন্য গোপন বার্তা (ঐচ্ছিক)</label><textarea id="secretMessage" maxlength="220" placeholder="তোমার মনের কথাটি এখানে লেখো..."></textarea></div>
+    </div>
+    <div class="actions"><button class="btn" type="submit">✦ CREATE MY BOARDING PASS</button><button class="btn secondary" type="button" id="resetBtn">RESET</button></div>
+  </form>
+  <div id="passArea" class="hidden">
+    <div class="ticket" id="ticket">
+      <div class="ticket-main">
+        <div class="ticket-label">2027 · NEW YEAR JOURNEY</div>
+        <div class="ticket-name" id="passName">YOUR NAME</div>
+        <div id="passWish" style="color:#d7cce5;font-family:'Noto Serif Bengali';font-size:13px;line-height:1.7">নতুন স্বপ্নের পথে...</div>
+        <div class="ticket-route"><span>FROM: 2026</span><span>TO: YOUR DREAMS</span></div>
+      </div>
+      <div class="ticket-side">
+        <div class="ticket-label">BOARDING</div>
+        <div class="ticket-year">2027</div>
+        <div class="ticket-code" id="passCode">SL-0000</div>
+        <div class="ticket-label" style="margin-top:12px">ONE LIFE · MANY STORIES</div>
+      </div>
+    </div>
+    <div class="actions" style="justify-content:center">
+      <button class="btn" type="button" id="sharePass">SHARE MY PASS</button>
+      <button class="btn secondary" type="button" id="downloadPass">SAVE PASS IMAGE</button>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="secretPanel">
+  <div class="section-kicker">02 / SEND A LITTLE MAGIC</div>
+  <h2>একটি গোপন বার্তা পাঠাও</h2>
+  <p class="lead">বার্তাটি লিংকের মধ্যেই থাকবে। বন্ধু লিংক খুলে সিল খুলবে, তারপর স্ক্র্যাচ করে বার্তাটি দেখতে পারবে।</p>
+  <div class="formgrid">
+    <div class="field"><label for="sender">তোমার নাম</label><input id="sender" maxlength="32" placeholder="প্রেরকের নাম"></div>
+    <div class="field"><label for="receiver">বন্ধুর নাম (ঐচ্ছিক)</label><input id="receiver" maxlength="32" placeholder="প্রাপকের নাম"></div>
+    <div class="field full"><label for="message">গোপন বার্তা</label><textarea id="message" maxlength="220" placeholder="নতুন বছরের শুভেচ্ছা..." required></textarea></div>
+  </div>
+  <div class="actions"><button class="btn" id="makeSecret" type="button">CREATE SECRET LINK</button></div>
+  <div id="secretLinkArea" class="hidden" style="margin-top:18px">
+    <label for="secretUrl">তোমার Secret Link</label>
+    <input id="secretUrl" readonly>
+    <div class="actions"><button class="btn" id="copyLink" type="button">COPY LINK</button><button class="btn secondary" id="shareSecret" type="button">SHARE ON WHATSAPP</button></div>
+  </div>
+</section>
+
+<section class="panel hidden" id="incomingPanel">
+  <div class="section-kicker">03 / A MESSAGE FOR YOU</div>
+  <h2 id="incomingTitle">তোমার জন্য একটি গোপন বার্তা এসেছে</h2>
+  <p class="lead" id="incomingFrom"></p>
+  <div class="secret-envelope">
+    <div class="ticket-label">SEALED WITH A LITTLE MAGIC</div>
+    <div class="seal" id="seal" role="button" tabindex="0" aria-label="Open the wax seal">SL</div>
+    <div id="sealHint" class="note">সিলটি ২ সেকেন্ড চেপে ধরে রাখো অথবা ট্যাপ করো।</div>
+    <div id="scratchArea" class="hidden">
+      <div class="scratchbox">
+        <div class="secret-under" id="revealedMessage">শুভ নববর্ষ ২০২৭!</div>
+        <canvas id="scratchCanvas"></canvas>
+      </div>
+      <p class="note">আঙুল বা মাউস দিয়ে ওপরের স্তরটি ঘষে সরাও।</p>
+      <div class="actions" style="justify-content:center"><button class="btn secondary" id="revealAll" type="button">REVEAL MESSAGE</button></div>
+    </div>
+  </div>
+  <div class="actions" style="justify-content:center"><button class="btn" id="createYourOwn" type="button">CREATE YOUR OWN PASS</button></div>
+</section>
+
+<section class="panel">
+  <div class="section-kicker">04 / PASS THE LIGHT</div>
+  <h2>একজন থেকে আরেকজনের কাছে</h2>
+  <p class="lead">তোমার বোর্ডিং পাস বা গোপন বার্তার লিংক বন্ধুদের পাঠাও। তারাও নিজেদের পাস তৈরি করে এই আনন্দ ছড়িয়ে দিতে পারবে।</p>
+  <p class="note">এই সংস্করণে শেয়ার করা বার্তা URL-এর মধ্যে থাকে। তাই লিংক যার কাছে যাবে, সে বার্তাটি দেখতে পারবে। সংবেদনশীল বা ব্যক্তিগত তথ্য লিখবে না। কোনো কেন্দ্রীয় ডেটাবেস বা স্বয়ংক্রিয় স্থায়ী Friend Chain এখনো যুক্ত নেই।</p>
+</section>
+
+<footer class="footer">MADE FOR NEW BEGINNINGS · 2027 SECRET LANTERN</footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+"use strict";
+const $ = id => document.getElementById(id);
+const params = new URLSearchParams(location.search);
+const safeText = (value, fallback="") => (value || fallback).toString().slice(0,220);
+function toast(message){const el=$("toast");el.textContent=message;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2400)}
+function baseUrl(){return location.origin+location.pathname}
+function makeCode(){return "SL-"+Math.random().toString(36).slice(2,6).toUpperCase()}
+function shareText(text,url){const full=text+" "+url; if(navigator.share){navigator.share({title:"2027 Secret Lantern",text,url}).catch(()=>{});}else{location.href="https://wa.me/?text="+encodeURIComponent(full)}}
+function updateCountdown(){
+ const target=new Date("2027-01-01T00:00:00");
+ let diff=Math.max(0,target-Date.now());
+ const d=Math.floor(diff/86400000);diff%=86400000;
+ const h=Math.floor(diff/3600000);diff%=3600000;
+ const m=Math.floor(diff/60000);const s=Math.floor((diff%60000)/1000);
+ $("days").textContent=String(d).padStart(3,"0");$("hours").textContent=String(h).padStart(2,"0");
+ $("minutes").textContent=String(m).padStart(2,"0");$("seconds").textContent=String(s).padStart(2,"0");
+}
+updateCountdown();setInterval(updateCountdown,1000);
+
+$("passForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const name=$("visitorName").value.trim();if(!name)return;
+ $("passName").textContent=name;$("passWish").textContent=$("wish").value.trim()||"নতুন স্বপ্নের পথে...";
+ $("passCode").textContent=makeCode();$("passArea").classList.remove("hidden");
+ $("passArea").scrollIntoView({behavior:"smooth",block:"center"});
+});
+$("resetBtn").addEventListener("click",()=>{$("passForm").reset();$("passArea").classList.add("hidden")});
+$("sharePass").addEventListener("click",()=>shareText("আমার ২০২৭ সালের New Year Boarding Pass তৈরি করেছি! তুমিও তৈরি করো:",baseUrl()));
+$("downloadPass").addEventListener("click",()=>{
+ const name=$("passName").textContent,wish=$("passWish").textContent,code=$("passCode").textContent;
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620"><defs><linearGradient id="g"><stop stop-color="#2b1b47"/><stop offset="1" stop-color="#0d081a"/></linearGradient><linearGradient id="gold"><stop stop-color="#fff0c0"/><stop offset="1" stop-color="#c18b3d"/></linearGradient></defs><rect width="1200" height="620" rx="36" fill="url(#g)"/><rect x="18" y="18" width="1164" height="584" rx="28" fill="none" stroke="#dcb76b" stroke-width="3"/><text x="70" y="100" fill="#eacb85" font-family="Georgia" font-size="28" letter-spacing="8">2027 · NEW YEAR JOURNEY</text><text x="70" y="285" fill="url(#gold)" font-family="Georgia" font-size="76" font-weight="bold">${escapeXml(name)}</text><text x="70" y="365" fill="#e8dced" font-family="Arial" font-size="30">${escapeXml(wish)}</text><path d="M70 430H850" stroke="#dcb76b" stroke-dasharray="8 10"/><text x="70" y="500" fill="#c7b7d5" font-family="Georgia" font-size="24">FROM: 2026  →  TO: YOUR DREAMS</text><path d="M930 18V602" stroke="#dcb76b" stroke-width="2" stroke-dasharray="10 12"/><text x="1000" y="180" fill="#eacb85" font-family="Georgia" font-size="26" text-anchor="middle">BOARDING</text><text x="1000" y="280" fill="#f8d98d" font-family="Georgia" font-size="90" text-anchor="middle">2027</text><text x="1000" y="365" fill="#fff0c0" font-family="Georgia" font-size="35" text-anchor="middle">${code}</text></svg>`;
+ const blob=new Blob([svg],{type:"image/svg+xml"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="2027-secret-lantern-pass.svg";a.click();URL.revokeObjectURL(url);
+});
+function escapeXml(s){return s.replace(/[<>&'"]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;","'":"&apos;",'"':"&quot;"}[c]))}
+
+$("makeSecret").addEventListener("click",()=>{
+ const msg=$("message").value.trim();if(!msg){toast("আগে একটি গোপন বার্তা লেখো।");$("message").focus();return}
+ const data={m:msg,f:$("sender").value.trim(),t:$("receiver").value.trim(),v:"1"};
+ const url=baseUrl()+"?secret="+encodeURIComponent(btoa(unescape(encodeURIComponent(JSON.stringify(data)))));
+ $("secretUrl").value=url;$("secretLinkArea").classList.remove("hidden");
+});
+$("copyLink").addEventListener("click",async()=>{
+ try{await navigator.clipboard.writeText($("secretUrl").value);toast("লিংক কপি হয়েছে!")}
+ catch{ $("secretUrl").select();document.execCommand("copy");toast("লিংক কপি করার চেষ্টা করা হয়েছে।")}
+});
+$("shareSecret").addEventListener("click",()=>shareText("তোমার জন্য আমার একটি গোপন New Year message আছে! সিল খুলে দেখো:",$("secretUrl").value));
+
+function decodeSecret(){
+ try{
+  const raw=params.get("secret");if(!raw)return null;
+  const obj=JSON.parse(decodeURIComponent(escape(atob(raw))));
+  if(!obj||typeof obj.m!=="string")return null;return obj;
+ }catch{return null}
+}
+const incoming=decodeSecret();
+if(incoming){
+ $("incomingPanel").classList.remove("hidden");
+ $("incomingTitle").textContent=incoming.t?incoming.t+"-এর জন্য একটি গোপন বার্তা":"তোমার জন্য একটি গোপন বার্তা এসেছে";
+ $("incomingFrom").textContent=incoming.f?"প্রেরক: "+safeText(incoming.f):"একজন বন্ধু তোমার জন্য বার্তা পাঠিয়েছে।";
+ $("revealedMessage").textContent=safeText(incoming.m,"শুভ নববর্ষ ২০২৭!");
+ $("incomingPanel").scrollIntoView({behavior:"smooth",block:"start"});
+}
+let holdTimer=null,opened=false;
+function openSeal(){
+ if(opened)return;opened=true;$("seal").textContent="✦";$("sealHint").textContent="সিল খোলা হয়েছে! এবার বার্তাটি স্ক্র্যাচ করে দেখো।";
+ $("scratchArea").classList.remove("hidden");setupScratch();
+}
+$("seal").addEventListener("click",openSeal);
+$("seal").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openSeal()}});
+$("seal").addEventListener("pointerdown",()=>{holdTimer=setTimeout(openSeal,900)});
+["pointerup","pointerleave","pointercancel"].forEach(evt=>$("seal").addEventListener(evt,()=>clearTimeout(holdTimer)));
+function setupScratch(){
+ const canvas=$("scratchCanvas"),box=canvas.parentElement,ctx=canvas.getContext("2d");
+ const rect=box.getBoundingClientRect(),ratio=Math.max(1,window.devicePixelRatio||1);
+ canvas.width=rec
